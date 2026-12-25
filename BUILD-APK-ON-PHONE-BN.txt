@@ -1,0 +1,15 @@
+মোবাইল দিয়ে APK তৈরি করার নিয়ম (GitHub Actions)
+
+১) ZIP ফাইলটি Extract করুন।
+২) GitHub-এ নতুন একটি Repository তৈরি করুন। নাম দিন Bangladesh-Photo-Studio
+৩) Extract করা PhotoStudioAndroid ফোল্ডারের ভেতরের সব ফাইল ও .github ফোল্ডার Repository-র root-এ Upload করুন।
+   খেয়াল রাখবেন: build.gradle, settings.gradle, app/ এবং .github/ সরাসরি Repository-র root-এ থাকবে।
+৪) GitHub Repository খুলে Actions ট্যাবে যান।
+৫) বাম পাশে “Build Android APK” workflow নির্বাচন করুন।
+৬) “Run workflow” চাপুন, তারপর সবুজ “Run workflow” বাটনে চাপুন।
+৭) Build শেষ হলে workflow run খুলে নিচে Artifacts অংশে “Bangladesh-Photo-Studio-APK” ডাউনলোড করুন।
+৮) ZIP Extract করে app-debug.apk ফাইলে চাপুন। প্রয়োজনে Android Settings থেকে এই উৎসের অ্যাপ Install করার অনুমতি দিন।
+
+নোট:
+- এটি Debug APK; ব্যক্তিগত পরীক্ষা/ইনস্টলের জন্য। Play Store-এ প্রকাশের জন্য আলাদা signed release build প্রয়োজন।
+- GitHub-এ আপলোডের সময় গোপন key/password দেবেন না।

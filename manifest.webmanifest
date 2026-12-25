@@ -1,0 +1,21 @@
+{
+  "id": "./",
+  "name": "Bangladesh Photo Studio & Layout Maker",
+  "short_name": "Photo Studio",
+  "description": "Crop passport, stamp and Teletalk photos and create print layouts.",
+  "lang": "bn",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f3f6fb",
+  "theme_color": "#103b70",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
